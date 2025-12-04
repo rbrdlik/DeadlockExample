@@ -1,0 +1,14 @@
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\bin\Debug\net9.0\DeadlockExample.exe
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\bin\Debug\net9.0\DeadlockExample.deps.json
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\bin\Debug\net9.0\DeadlockExample.runtimeconfig.json
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\bin\Debug\net9.0\DeadlockExample.dll
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\bin\Debug\net9.0\DeadlockExample.pdb
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\DeadlockExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\DeadlockExample.AssemblyInfoInputs.cache
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\DeadlockExample.AssemblyInfo.cs
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\DeadlockExample.csproj.CoreCompileInputs.cache
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\DeadlockExample.dll
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\refint\DeadlockExample.dll
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\DeadlockExample.pdb
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\DeadlockExample.genruntimeconfig.cache
+C:\Users\roman.brdlik\RiderProjects\DeadlockExample\DeadlockExample\obj\Debug\net9.0\ref\DeadlockExample.dll
